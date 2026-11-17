@@ -63,6 +63,7 @@ target-version = "py314"
 [dependency-groups]
 dev = [
     "mypy>=1.7.1",
+    "pyrefly>=1.4.0",
     "ruff>=0.15.17.0",
     "semgrep>=1.167.0.0",
     "annotated-types>=0.8.0",
