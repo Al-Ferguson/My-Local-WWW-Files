@@ -21,7 +21,7 @@ __version__: str = "0.1.8"
 import datetime as dt
 from zoneinfo import ZoneInfo
 
-import httpx as rq
+import httpx2 as rq
 from icalendar import Calendar, Event
 
 # endregion Imports
