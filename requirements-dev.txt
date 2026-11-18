@@ -4,6 +4,7 @@
 #
 # Added for syntax checking
 mypy>=2.4.0
+pyrefly>=1.4.0
 ruff>=0.17.0
 semgrep>=1.182.0
 #

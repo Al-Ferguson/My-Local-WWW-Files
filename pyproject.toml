@@ -10,7 +10,7 @@ authors = [
     { name = "Al Ferguson", email = "aferguson@neptunescove.org" },
 ]
 maintainers = [
-    {name = "Al Ferguson", email = "aferguson@neptunescove.org>"},
+    {name = "Al Ferguson", email = "aferguson@neptunescove.org"},
 ]
 classifiers  = [
     # How mature is this project? Common values are
@@ -18,12 +18,12 @@ classifiers  = [
     #   4 - Beta
     #   5 - Production/Stable    
     "Development Status :: 4 - Beta",
-    "Intended Audience :: Personal Use",
-    "Programming Language :: Python :: >=3.14",
+    "Intended Audience :: Other Audience",
+    "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
     "gunicorn>=26.2.0",
-    "httpx2>=2.16.0",
+    "httpx2[http2]>=2.16.0",
     "icalendar>=7.3.0",
 ]
 
